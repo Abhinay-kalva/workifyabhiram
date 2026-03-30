@@ -1,0 +1,58 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.main-content {
+  flex-grow: 1;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+}
+
+/* Background animated decorative blobs */
+.bg-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.2;
+  mix-blend-mode: multiply;
+  animation: blob 7s infinite cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 0;
+}
+
+.blob-1 {
+  top: -20px;
+  left: -20px;
+  width: 400px;
+  height: 400px;
+  background-color: var(--brand-500);
+}
+
+.blob-2 {
+  top: -20px;
+  right: -20px;
+  width: 400px;
+  height: 400px;
+  background-color: #a855f7;
+  animation-delay: 2s;
+}
+
+.blob-3 {
+  bottom: -50px;
+  left: 100px;
+  width: 400px;
+  height: 400px;
+  background-color: #ec4899;
+  animation-delay: 4s;
+}
+
+@keyframes blob {
+  0% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}

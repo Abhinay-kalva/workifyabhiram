@@ -1,0 +1,17 @@
+com\urbancompany\clone\controller\DispatchRequest.class
+com\urbancompany\clone\model\User.class
+com\urbancompany\clone\service\EmergencyDispatchService.class
+com\urbancompany\clone\model\Booking.class
+com\urbancompany\clone\CloneApplication.class
+com\urbancompany\clone\model\Role.class
+com\urbancompany\clone\repository\ProviderProfileRepository.class
+com\urbancompany\clone\model\ProviderProfile.class
+com\urbancompany\clone\repository\CategoryRepository.class
+com\urbancompany\clone\model\BookingStatus.class
+com\urbancompany\clone\controller\EmergencyController.class
+com\urbancompany\clone\model\Category.class
+com\urbancompany\clone\model\HomeService.class
+com\urbancompany\clone\repository\UserRepository.class
+com\urbancompany\clone\service\AuthService.class
+com\urbancompany\clone\repository\HomeServiceRepository.class
+com\urbancompany\clone\repository\BookingRepository.class
